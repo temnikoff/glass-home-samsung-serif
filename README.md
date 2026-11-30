@@ -4,6 +4,14 @@ A minimal, dark-glass home screen for Samsung Tizen TVs: a full-screen photo, a 
 
 This is an unofficial fork of [victaphu/glass-home-samsung-tv](https://github.com/victaphu/glass-home-samsung-tv) (MIT). It is not affiliated with Samsung. It was tested on one 2020 Samsung lifestyle TV running Tizen 5.5. **The Serif model itself has not been tested.** Treat other models as unverified; upstream lists the TVs people have reported working.
 
+## Screenshots
+
+Desktop preview with sample weather data. Personal details are blurred.
+
+![Home screen with the compact dock](docs/screenshots/serif/home.jpg)
+
+![Photo-credit menu, opened with Down then OK](docs/screenshots/serif/caption-menu.jpg)
+
 ## What this fork adds
 
 - **Compact dock, bottom-left.** About 25% smaller than upstream, so most of the photo stays visible. The app name appears under the focused tile.
